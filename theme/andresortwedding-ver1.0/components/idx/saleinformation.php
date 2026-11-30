@@ -46,13 +46,13 @@
             'title' => 'バナー画像 2',
           ],
           [
-            'name' => 'bnr_261113-3.jpg',
-            'link' => 'https://www.arluis.com/fair-cp/gnz-srg-campaign3/',
+            'name' => 'bnr_261130-1.jpg',
+            'link' => 'https://www.arluis.com/fair-cp/chapel_awfair/',
             'title' => 'バナー画像 3',
           ],
           [
-            'name' => 'bnr_260902-1.jpg',
-            'link' => 'https://beokinawa-couple-anniversary.jp/2026/campaign/fair/',
+            'name' => 'bnr_261130-2.jpg',
+            'link' => 'https://www.arluis.com/fair-cp/photowedding-kaigai/',
             'title' => 'バナー画像 4',
           ],
         ];
