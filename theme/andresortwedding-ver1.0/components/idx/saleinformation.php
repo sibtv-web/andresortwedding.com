@@ -36,8 +36,8 @@
       <?php 
         $bnrImages = [
           [
-            'name' => 'bnr_261113-1.png',
-            'link' => 'https://www.his-wedding.com/fair/blackfriday/',
+            'name' => 'bnr_261207-1.jpg',
+            'link' => 'https://www.his-wedding.com/special/event/',
             'title' => 'バナー画像 1',
           ],
           [
