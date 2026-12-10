@@ -2,6 +2,9 @@
 /* include */
 get_template_part( 'inc/styles' );
 get_template_part( 'inc/scripts' );
+require_once get_theme_file_path( 'inc/breadcrumb.php' );   // パンくずリスト データ生成
+require_once get_theme_file_path( 'inc/data/faq.php' );     // FAQ データ（表示・構造化データ共通）
+require_once get_theme_file_path( 'inc/schema.php' );       // Yoast SEO 構造化データ拡張
 
 /* setup */
 function setup() {
